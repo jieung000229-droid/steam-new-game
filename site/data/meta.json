@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T16:03+09:00",
+ "updated_at": "2026-12-10T03:53+09:00",
  "repo": "jieung000229-droid/steam-new-game",
  "img_prefix": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/",
  "complete": {
@@ -8,10 +8,10 @@
   "specials": false
  },
  "stat": {
-  "total": 34239,
-  "dated": 21150,
-  "tbd": 13089,
-  "on_sale": 11254,
-  "sale_with_end": 11246
+  "total": 34857,
+  "dated": 21798,
+  "tbd": 13059,
+  "on_sale": 11167,
+  "sale_with_end": 11157
  }
 }
